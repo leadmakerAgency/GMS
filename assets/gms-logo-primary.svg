@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  
+  <path fill="#228cdb" d="M292,75 Q292,68 299,68 L299,68 Q306,68 306,75 L306,89 Q306,92 303,92 L295,92 Q292,92 292,89 Z"></path>
+  <path fill="#0b7189" d="M313,62 Q313,55 320,55 L320,55 Q327,55 327,62 L327,89 Q327,92 324,92 L316,92 Q313,92 313,89 Z"></path>
+  <path fill="#170a1c" d="M334,47 Q334,40 341,40 L341,40 Q348,40 348,47 L348,89 Q348,92 345,92 L337,92 Q334,92 334,89 Z"></path>
+  <text x="320" y="146" text-anchor="middle" font-family="&#39;Libre Franklin&#39;,&#39;Helvetica Neue&#39;,Arial,sans-serif" font-weight="700" font-size="34" fill="#170a1c" letter-spacing="-0.3">Global Management Services</text>
+  <text x="320" y="180" text-anchor="middle" font-family="&#39;Libre Franklin&#39;,&#39;Helvetica Neue&#39;,Arial,sans-serif" font-weight="500" font-size="15" fill="#0b7189" letter-spacing="3">EXPAT FINANCIAL PLANNING</text>
+</svg>

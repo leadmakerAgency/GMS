@@ -1,0 +1,13 @@
+{
+  "name": "gms-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "cms:config": "node scripts/generate-cms-config.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}
