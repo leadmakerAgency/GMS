@@ -7,6 +7,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("css");
   // Sveltia CMS admin panel
   eleventyConfig.addPassthroughCopy("admin");
+  eleventyConfig.addPassthroughCopy("llms.txt");
 
   // All existing root-level HTML pages — Eleventy copies them as-is to _site/
   readdirSync(".")
